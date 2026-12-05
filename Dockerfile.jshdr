@@ -1,0 +1,17 @@
+# Fu/JSHDR's official extension is Linux x86-64 + Python 3.6. On Apple
+# Silicon Docker runs this image through linux/amd64 emulation.
+FROM --platform=linux/amd64 python:3.6-slim-buster
+
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PYTHONUNBUFFERED=1
+
+RUN python -m pip install --no-cache-dir "pip<22" \
+    && python -m pip install --no-cache-dir \
+        torch==1.5.0 \
+        torchvision==0.6.0 \
+        numpy==1.19.5 \
+        Pillow==8.4.0 \
+        opencv-python-headless==4.5.5.64
+
+WORKDIR /workspace
+

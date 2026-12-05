@@ -1,0 +1,7 @@
+# Keep the large phone-test images in Git LFS; labels and scripts remain normal Git files.
+data/surfer_labels_result/images/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+data/surfer_labels_result/images/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+data/surfer_labels_result/images/**/*.png filter=lfs diff=lfs merge=lfs -text
+data/surfer_labels_result/images/*.jpg filter=lfs diff=lfs merge=lfs -text
+data/surfer_labels_result/images/*.jpeg filter=lfs diff=lfs merge=lfs -text
+data/surfer_labels_result/images/*.png filter=lfs diff=lfs merge=lfs -text

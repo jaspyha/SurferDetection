@@ -1,0 +1,12 @@
+# Local datasets and generated training artifacts
+data/*
+!data/surfer_labels_result/
+!data/surfer_labels_result/images/
+!data/surfer_labels_result/labels/
+data/surfer_labels_result/preview/
+data/surfer_labels_result/.DS_Store
+runs/
+*.pt
+*.onnx
+SurferDetection_phone_test_bundle.zip*
+
