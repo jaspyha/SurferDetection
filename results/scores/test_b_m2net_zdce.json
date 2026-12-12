@@ -1,0 +1,3381 @@
+{
+  "method": "m2net_zdce",
+  "split": "test_b",
+  "imgsz": 640,
+  "conf": 0.25,
+  "mAP50": null,
+  "mAP50_95": null,
+  "rows": [
+    {
+      "name": "Church_2021_02_19_0102pm_frame_18_right_jpg.rf.cd7a6931b61eaef976145909db3989b1.jpg",
+      "n_gt": 10,
+      "n_pred": 10,
+      "tp": 7,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0112pm_frame_20_right_jpg.rf.b424a43c8d830ccff4529888869feae6.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 14,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0112pm_frame_3_right_jpg.rf.fbc0c5c94269b72124d83310c9ecac53.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0112pm_frame_5_left_jpg.rf.ed8821ef748c5987846c007077350bde.jpg",
+      "n_gt": 17,
+      "n_pred": 16,
+      "tp": 14,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0122pm_frame_15_right_jpg.rf.dff46e31cee2bef48f9a6318d6683d5e.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 10,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0122pm_frame_27_right_jpg.rf.754d5cb9df5aad7158eba6cb9b6437ec.jpg",
+      "n_gt": 14,
+      "n_pred": 16,
+      "tp": 11,
+      "fp": 5,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0122pm_frame_4_left_jpg.rf.2952163e0ecf18ae5d721af5e35a6a06.jpg",
+      "n_gt": 14,
+      "n_pred": 15,
+      "tp": 12,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0132pm_frame_21_right_jpg.rf.527028112883214522238fb959600538.jpg",
+      "n_gt": 14,
+      "n_pred": 16,
+      "tp": 8,
+      "fp": 8,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0132pm_frame_5_left_jpg.rf.baa009d4cf5b0c762158a162138f8d8e.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0142pm_frame_16_left_jpg.rf.a3f7bda784fc99713f17dd85834da6ca.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0142pm_frame_6_right_jpg.rf.ab0b2796d7622908b7f42aaffce39813.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 5,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_0152pm_frame_1_left_jpg.rf.aa85fa4a236ac3516c0a94c7686c722b.jpg",
+      "n_gt": 1,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_11_right_jpg.rf.e333993c455607bdba6b1938db00a864.jpg",
+      "n_gt": 17,
+      "n_pred": 21,
+      "tp": 15,
+      "fp": 6,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_19_left_jpg.rf.e0815fb0e5cf124c6212806747c6f3da.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 11,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_21_left_jpg.rf.59a084e48c12fa07d2442efe6c1e63f4.jpg",
+      "n_gt": 14,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_23_left_jpg.rf.1751ec8425d0d8a33790c8d3a97d899a.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 12,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_23_right_jpg.rf.3b574b85d25d5758f6d910922a270c11.jpg",
+      "n_gt": 23,
+      "n_pred": 21,
+      "tp": 18,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_25_right_jpg.rf.e84e7cc9388f301239141e93a3e1c9b9.jpg",
+      "n_gt": 22,
+      "n_pred": 23,
+      "tp": 19,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1101am_frame_3_right_jpg.rf.652e95b8d8e5511743ab23f6d0a9f7a0.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 6,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1121am_frame_10_right_jpg.rf.d0cc2704e18316ef7d8541c58800c738.jpg",
+      "n_gt": 14,
+      "n_pred": 15,
+      "tp": 9,
+      "fp": 6,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1121am_frame_7_right_jpg.rf.1e7aecb6cab87e251962ba4dce8287db.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 10,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1131am_frame_17_right_jpg.rf.a4b2c6e274c397873066dbc598181eed.jpg",
+      "n_gt": 12,
+      "n_pred": 14,
+      "tp": 12,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1131am_frame_19_right_jpg.rf.da49ae20297cbf645652dd8e435d293c.jpg",
+      "n_gt": 12,
+      "n_pred": 13,
+      "tp": 10,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1131am_frame_26_right_jpg.rf.d62d4b0c1f0aa7291ba0b68c1163c90a.jpg",
+      "n_gt": 17,
+      "n_pred": 15,
+      "tp": 10,
+      "fp": 5,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Church_2021_02_19_1131am_frame_8_right_jpg.rf.1e89b69beb16355a22c4ae863eba83d1.jpg",
+      "n_gt": 11,
+      "n_pred": 13,
+      "tp": 7,
+      "fp": 6,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1141am_frame_18_left_jpg.rf.6175555d51e112c4e70e3f7ebcc01815.jpg",
+      "n_gt": 7,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1141am_frame_1_right_jpg.rf.59bfe06b3dc9334ee6671145ba2f9ad7.jpg",
+      "n_gt": 16,
+      "n_pred": 14,
+      "tp": 14,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1141am_frame_6_left_jpg.rf.81a1c4ac55220a43caa54144d17ec156.jpg",
+      "n_gt": 7,
+      "n_pred": 9,
+      "tp": 6,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1151am_frame_10_right_jpg.rf.f2936cb758564a64b0d06c1ce4644704.jpg",
+      "n_gt": 6,
+      "n_pred": 2,
+      "tp": 1,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1151am_frame_1_left_jpg.rf.d68ddebb506429a6423891508c0aba86.jpg",
+      "n_gt": 10,
+      "n_pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1212pm_frame_12_left_jpg.rf.516e50003cf72d9a5d218df15fd8f495.jpg",
+      "n_gt": 11,
+      "n_pred": 10,
+      "tp": 9,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1212pm_frame_5_left_jpg.rf.245049399910b04d8dfee0960730b3a3.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1232pm_frame_12_left_jpg.rf.588c744272a3bfb1b39f94ea77df3c6b.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Church_2021_02_19_1242pm_frame_17_left_jpg.rf.165598e4bd5d218d42e34855837f5fa8.jpg",
+      "n_gt": 16,
+      "n_pred": 16,
+      "tp": 13,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Hightower_frame_11_right_jpg.rf.c062a6e0edab49bebecbd12dea9e6c15.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Hightower_frame_23_left_jpg.rf.41e5ca3df3dec1c7542be8a2a595d92a.jpg",
+      "n_gt": 8,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Hightower_frame_32_left_jpg.rf.99f62f3cd4e937e0fc037fa330302487.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Hightower_frame_5_left_jpg.rf.e72b2337b88bbb3cb2f8c37141673773.jpg",
+      "n_gt": 7,
+      "n_pred": 8,
+      "tp": 6,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0100pm_frame_15_left_jpg.rf.cf6561023a1494344d23fd915eed4833.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0110pm_frame_7_right_jpg.rf.e5b875bd01b9e3fc31c698e287f4ca68.jpg",
+      "n_gt": 17,
+      "n_pred": 17,
+      "tp": 17,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0120pm_frame_20_left_jpg.rf.538096019f79f0049ffe061c3faeabe7.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0120pm_frame_26_right_jpg.rf.3ac32641ec3342d375eddc7a0c2b8529.jpg",
+      "n_gt": 18,
+      "n_pred": 17,
+      "tp": 15,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0120pm_frame_6_left_jpg.rf.b8d176617ea644041568ee3c9e68fe83.jpg",
+      "n_gt": 10,
+      "n_pred": 10,
+      "tp": 10,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0130pm_frame_28_right_jpg.rf.b427f8d50d93b8a6d2e89f9828c94159.jpg",
+      "n_gt": 26,
+      "n_pred": 27,
+      "tp": 26,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0130pm_frame_30_right_jpg.rf.90d6458f40f82b13d509cce492df4b5e.jpg",
+      "n_gt": 25,
+      "n_pred": 24,
+      "tp": 24,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0130pm_frame_31_left_jpg.rf.0e84ce56034a001b7b643597692ad0dd.jpg",
+      "n_gt": 6,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0130pm_frame_7_right_jpg.rf.79a0915f8354eaaeb0b809318f19788a.jpg",
+      "n_gt": 17,
+      "n_pred": 16,
+      "tp": 16,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0140pm_frame_19_left_jpg.rf.971ac3afb5d8b3f422ddae201c71b86d.jpg",
+      "n_gt": 5,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0140pm_frame_30_left_jpg.rf.dfb53d68171afb419a1e8ec5afea2541.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0140pm_frame_4_right_jpg.rf.b28d4af18d40199918fc1b0049f36aa9.jpg",
+      "n_gt": 21,
+      "n_pred": 22,
+      "tp": 21,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0150pm_frame_21_left_jpg.rf.1ff05b40bfae86c39e22022659915042.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0200pm_frame_11_right_jpg.rf.c2991a1685b0bc0ef32b9952b26c7b1d.jpg",
+      "n_gt": 27,
+      "n_pred": 21,
+      "tp": 19,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0200pm_frame_14_left_jpg.rf.83356d07332f9db041459a571b9cc62e.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0200pm_frame_16_left_jpg.rf.2108b913eb4254f31866a50ad63e9134.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0200pm_frame_26_left_jpg.rf.9f564b1d87599fa62fd3d2170a8eec33.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_0200pm_frame_7_right_jpg.rf.afae9a46d7cccc4e7e937dffd4c65f8f.jpg",
+      "n_gt": 34,
+      "n_pred": 30,
+      "tp": 26,
+      "fp": 4,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1100am_frame_16_left_jpg.rf.df9c6285b9352c7666bb2d94ae1932b2.jpg",
+      "n_gt": 4,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1100am_frame_16_right_jpg.rf.663671c5c0ea52674602ec642bc64944.jpg",
+      "n_gt": 21,
+      "n_pred": 22,
+      "tp": 21,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1100am_frame_1_left_jpg.rf.2f4e9de14921019b1cd91df97076ffe8.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1110am_frame_14_left_jpg.rf.70d1c0b1315e36d633fbd4ec00b8ee1c.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1110am_frame_21_left_jpg.rf.e9103290470d7b1088dfa1aeb06eb9c3.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1130am_frame_12_left_jpg.rf.31dca30adeb2df7bbe34bb1ffde47008.jpg",
+      "n_gt": 14,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1130am_frame_24_left_jpg.rf.21a01d50250a2f92385ee16c29d3fd6c.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1130am_frame_24_right_jpg.rf.2c64a79b4fec4d1a45fa8acc5c841ba2.jpg",
+      "n_gt": 25,
+      "n_pred": 25,
+      "tp": 23,
+      "fp": 2,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Jacks_2021_02_19_1140am_frame_26_right_jpg.rf.8904d5d4d43c4edea8c28a23bbff5e29.jpg",
+      "n_gt": 24,
+      "n_pred": 25,
+      "tp": 24,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1150am_frame_30_right_jpg.rf.32fe2b41a57d2d47a99661e3bb4d321b.jpg",
+      "n_gt": 16,
+      "n_pred": 16,
+      "tp": 16,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1200pm_frame_14_right_jpg.rf.28d05f94a52a8a36467d3bc0c7307274.jpg",
+      "n_gt": 13,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1200pm_frame_21_left_jpg.rf.68329306997544ef094c1be0c99d01f5.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1200pm_frame_4_left_jpg.rf.228459f1190b75b46d7a23b00b870d08.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1200pm_frame_8_right_jpg.rf.9c1a6d4e0445bf0687ff3856342d38d7.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1210pm_frame_9_left_jpg.rf.09553ad0e51cf33366364ff58817843e.jpg",
+      "n_gt": 7,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1220pm_frame_28_left_jpg.rf.7aaa6c877c588fd6f9c1acff4fd77150.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1230pm_frame_3_left_jpg.rf.5bbe979beadf70646672722902647fee.jpg",
+      "n_gt": 10,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Jacks_2021_02_19_1240pm_frame_27_left_jpg.rf.b1a9c245d03da2861ecd0cbbd9e2ce83.jpg",
+      "n_gt": 7,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1250pm_frame_13_right_jpg.rf.d3ad49b65dc171da31a591993402dd2d.jpg",
+      "n_gt": 19,
+      "n_pred": 19,
+      "tp": 19,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Jacks_2021_02_19_1250pm_frame_17_left_jpg.rf.7184c167cc2872dc48c446cc1f2f7778.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_0111pm_frame_16_right_jpg.rf.bcda70dbccdb58be8f3f98fcd2ec7fb6.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 3,
+      "fp": 4,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_0131pm_frame_30_right_jpg.rf.91485cc575b67a459d56127c4d6a20f2.jpg",
+      "n_gt": 10,
+      "n_pred": 10,
+      "tp": 6,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_0151pm_frame_27_left_jpg.rf.77138693266e284f999d515283456d5e.jpg",
+      "n_gt": 10,
+      "n_pred": 12,
+      "tp": 7,
+      "fp": 5,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_0151pm_frame_3_left_jpg.rf.151fa171f9a1650f4c237dfd988bb91a.jpg",
+      "n_gt": 22,
+      "n_pred": 23,
+      "tp": 12,
+      "fp": 11,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1100am_frame_15_left_jpg.rf.6300d27bf28971823b12e9c6a3f854fd.jpg",
+      "n_gt": 32,
+      "n_pred": 35,
+      "tp": 24,
+      "fp": 11,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1110am_frame_11_right_jpg.rf.c42bc67b0bcddf1b5ebd92a9579ed7b5.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1110am_frame_12_left_jpg.rf.f6e50739fced05247aac7e8d133b8430.jpg",
+      "n_gt": 24,
+      "n_pred": 25,
+      "tp": 18,
+      "fp": 7,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1110am_frame_27_right_jpg.rf.ff1105a9136ca010efd4289e4d9afda7.jpg",
+      "n_gt": 4,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1140am_frame_13_left_jpg.rf.2a2b5cf6d6448f504d33dcdfb9b83739.jpg",
+      "n_gt": 16,
+      "n_pred": 14,
+      "tp": 10,
+      "fp": 4,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1151am_frame_11_right_jpg.rf.fcd9cb49b70be40bb52b93dcda244529.jpg",
+      "n_gt": 1,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1151am_frame_22_left_jpg.rf.8cab025eb5c80e5229eb30f36444f839.jpg",
+      "n_gt": 23,
+      "n_pred": 23,
+      "tp": 17,
+      "fp": 6,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1151am_frame_9_left_jpg.rf.0ad0222096b989235b3fd69bde31700f.jpg",
+      "n_gt": 25,
+      "n_pred": 27,
+      "tp": 21,
+      "fp": 6,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1201pm_frame_1_right_jpg.rf.8a936303fd529d799a9d76a943823e99.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1201pm_frame_23_left_jpg.rf.d665d8b1b155d824d30a6aeef34d8a7d.jpg",
+      "n_gt": 20,
+      "n_pred": 18,
+      "tp": 17,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1201pm_frame_28_left_jpg.rf.def3f14831727d8fbe681bd39b6f5e87.jpg",
+      "n_gt": 21,
+      "n_pred": 24,
+      "tp": 17,
+      "fp": 7,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1201pm_frame_8_right_jpg.rf.4313077ed77544830bb432cdfccfc872.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 3,
+      "fp": 2,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1211pm_frame_19_left_jpg.rf.467a9aecc107e659f2b4883d004fa169.jpg",
+      "n_gt": 25,
+      "n_pred": 25,
+      "tp": 18,
+      "fp": 7,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1211pm_frame_31_right_jpg.rf.8edd4bb116a1a0a5013ff4904ec50b64.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1221pm_frame_30_left_jpg.rf.db8cea64b2c9353b45da4c3f9ca4e3e4.jpg",
+      "n_gt": 23,
+      "n_pred": 23,
+      "tp": 14,
+      "fp": 9,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1231pm_frame_22_right_jpg.rf.110631631ee27b00e700b46fb63d503b.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 1,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1231pm_frame_29_left_jpg.rf.55a6c29242c4d4c2f4ac1d715b74819b.jpg",
+      "n_gt": 22,
+      "n_pred": 23,
+      "tp": 16,
+      "fp": 7,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1231pm_frame_31_left_jpg.rf.aa24a168640270a9dc56ef0f227868dc.jpg",
+      "n_gt": 14,
+      "n_pred": 15,
+      "tp": 13,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1231pm_frame_4_right_jpg.rf.ac2e24bff59559e205b1550e3ab50efe.jpg",
+      "n_gt": 3,
+      "n_pred": 4,
+      "tp": 2,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1251pm_frame_22_left_jpg.rf.5e47e4e8bb6576dd4e6081859e431b6c.jpg",
+      "n_gt": 18,
+      "n_pred": 18,
+      "tp": 14,
+      "fp": 4,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1251pm_frame_22_right_jpg.rf.f71498ed344ade2f4dbaeb339c8b61e9.jpg",
+      "n_gt": 8,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "LowerTrestles_2021_02_19_1251pm_frame_30_right_jpg.rf.947c80b1ade3414c8d27c48d203014ed.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 4,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Lowers_frame_13_left_jpg.rf.37c045a0bf47bf1e5861ebdb7732ab09.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Lowers_frame_1_left_jpg.rf.085f03bf81032c77cc1b6e4b285c15c6.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 10,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0107pm_frame_22_left_jpg.rf.9a2a9a87e0159328511c8329b758aa75.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0107pm_frame_8_left_jpg.rf.1ed0861106118be08d5ad4cd73fe5d37.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0117pm_frame_29_left_jpg.rf.e3b1215a25608815ccfdc2ae58069a70.jpg",
+      "n_gt": 9,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0117pm_frame_31_left_jpg.rf.a347c066c2b3286c7e279fa3adac9115.jpg",
+      "n_gt": 11,
+      "n_pred": 10,
+      "tp": 9,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0127pm_frame_29_left_jpg.rf.c295aa4f0baacc91d9a5ff2585a74fb6.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0137pm_frame_10_right_jpg.rf.60045fa5c62b63ee9c882f8699d7e452.jpg",
+      "n_gt": 14,
+      "n_pred": 16,
+      "tp": 14,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0137pm_frame_15_right_jpg.rf.4a3e28fa32262af6ec7ff1554c9132fd.jpg",
+      "n_gt": 13,
+      "n_pred": 13,
+      "tp": 13,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0147pm_frame_25_left_jpg.rf.bdddca89c86d263f2d7f7cad487c5eb0.jpg",
+      "n_gt": 16,
+      "n_pred": 19,
+      "tp": 15,
+      "fp": 4,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_0157pm_frame_27_right_jpg.rf.0c6b7d9606798df9ef5a9c1c4f5fde8c.jpg",
+      "n_gt": 21,
+      "n_pred": 25,
+      "tp": 18,
+      "fp": 7,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1107am_frame_30_left_jpg.rf.68a52e54bdbba1883274601437262600.jpg",
+      "n_gt": 15,
+      "n_pred": 15,
+      "tp": 14,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1107am_frame_30_right_jpg.rf.2d121060c77c8056bfa5e90175da79ab.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 14,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1117am_frame_16_left_jpg.rf.06f81c0c597653448e7c949ea36768cb.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 12,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1117am_frame_19_left_jpg.rf.7db0e3530ee37a004d460c0bd858f0d2.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 11,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1117am_frame_21_left_jpg.rf.c502ded6c86b89c035bb5ff268c56e04.jpg",
+      "n_gt": 10,
+      "n_pred": 10,
+      "tp": 10,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1117am_frame_28_left_jpg.rf.16ae51f7f3b37ad7a3450bbe64fe858f.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 13,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1117am_frame_7_right_jpg.rf.0e6a4b0f6ca68f31e0f0ebfae19ba184.jpg",
+      "n_gt": 17,
+      "n_pred": 20,
+      "tp": 14,
+      "fp": 6,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1127am_frame_12_right_jpg.rf.1b61ffb261e97a99fdbc33f8e3ac86c1.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 13,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1127am_frame_21_left_jpg.rf.bc2ae2a28dc302463c25e8982e8352b5.jpg",
+      "n_gt": 7,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1127am_frame_3_left_jpg.rf.496b754a9db4c9bd11813beb46e9f867.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 9,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1127am_frame_7_right_jpg.rf.5d9c8bdcd6eb0e376e0a5369135c3a34.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 9,
+      "fp": 5,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1137am_frame_10_left_jpg.rf.0bcb5aa90115594e79547a9c4419b4dc.jpg",
+      "n_gt": 9,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1137am_frame_10_right_jpg.rf.f45d297854ab46cd90ea1768937a30fb.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1137am_frame_8_left_jpg.rf.bec112d0ee23922e0563dece92dd64e9.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1147am_frame_2_right_jpg.rf.43d930a0b9660efebd5f30e89ec0d36d.jpg",
+      "n_gt": 13,
+      "n_pred": 13,
+      "tp": 13,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1147am_frame_4_right_jpg.rf.c81986cbc827c994a2dbe2b05e2d5717.jpg",
+      "n_gt": 14,
+      "n_pred": 13,
+      "tp": 12,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1147am_frame_6_left_jpg.rf.3af1483deadf2e2a89eb10290e0905fd.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 14,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1207pm_frame_22_right_jpg.rf.3d9e82242f4b1fc3346c6dc03071033a.jpg",
+      "n_gt": 12,
+      "n_pred": 11,
+      "tp": 11,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1217pm_frame_20_right_jpg.rf.dd93b6eb7eb3a9271648c9b15a365794.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1217pm_frame_8_left_jpg.rf.e8b7eb7c561bc0543329681f2c4e8518.jpg",
+      "n_gt": 15,
+      "n_pred": 16,
+      "tp": 15,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1227pm_frame_17_right_jpg.rf.2aa928102c2cbdf3a634d73252e44ab2.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1237pm_frame_29_left_jpg.rf.2c20c385c05a675df5d3b23dc4df0be0.jpg",
+      "n_gt": 18,
+      "n_pred": 18,
+      "tp": 18,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1247pm_frame_30_right_jpg.rf.1864dacdb4812d15397d2e5cf2224aea.jpg",
+      "n_gt": 9,
+      "n_pred": 11,
+      "tp": 9,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1247pm_frame_7_right_jpg.rf.7f9ae69af051274b1f4fce0026e92532.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "PlesurePoint_2021_02_19_1257pm_frame_12_left_jpg.rf.76c0f1636db132985492f81f0e7abf05.jpg",
+      "n_gt": 16,
+      "n_pred": 16,
+      "tp": 16,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0102pm_frame_11_left_jpg.rf.198684e95ec954b9a3351bfa95f27f28.jpg",
+      "n_gt": 10,
+      "n_pred": 8,
+      "tp": 3,
+      "fp": 5,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0102pm_frame_16_left_jpg.rf.b05bfb0e74793a0a2d035befcfb2af44.jpg",
+      "n_gt": 13,
+      "n_pred": 10,
+      "tp": 8,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0102pm_frame_22_left_jpg.rf.6a1dfae4002c1c4256b0daac16b9fa55.jpg",
+      "n_gt": 10,
+      "n_pred": 11,
+      "tp": 5,
+      "fp": 6,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0112pm_frame_22_left_jpg.rf.6e010101f1e195caa13a2033a6d2f43a.jpg",
+      "n_gt": 11,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0112pm_frame_8_right_jpg.rf.6bdcbfc028c8b9685b342b22d44af966.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0132pm_frame_28_left_jpg.rf.905ca964bec466c9cf7631255fa0ef49.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 11,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0132pm_frame_28_right_jpg.rf.4374ddc269e92b15ded1420e93aedd16.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0132pm_frame_31_right_jpg.rf.fad653b76c6b519bc47be5d064fac010.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0132pm_frame_7_left_jpg.rf.009f53ed7c965c801543c3cc90f98e8b.jpg",
+      "n_gt": 15,
+      "n_pred": 9,
+      "tp": 7,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0142pm_frame_10_left_jpg.rf.9ed14fa3bf3f3f05af725d06b181c46e.jpg",
+      "n_gt": 12,
+      "n_pred": 10,
+      "tp": 6,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_0142pm_frame_17_left_jpg.rf.cf7a20b8ccfccddfe11568c4cb5aa841.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 5,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1121am_frame_19_left_jpg.rf.2eed376cc8f1f62c6700dfa6c28a1fa7.jpg",
+      "n_gt": 17,
+      "n_pred": 15,
+      "tp": 10,
+      "fp": 5,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1121am_frame_30_left_jpg.rf.06c2b0abbb2e59bd5f0df053db64b1e7.jpg",
+      "n_gt": 11,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1121am_frame_8_left_jpg.rf.957c453cc09b93de3057a1a5dcf1895b.jpg",
+      "n_gt": 14,
+      "n_pred": 10,
+      "tp": 7,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1141am_frame_11_right_jpg.rf.838676591269ab157d806aae54742333.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1141am_frame_12_left_jpg.rf.0660d783fad936a51b8042a455b1c1fb.jpg",
+      "n_gt": 6,
+      "n_pred": 8,
+      "tp": 2,
+      "fp": 6,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1141am_frame_13_left_jpg.rf.3c9a27c382e77ddd53482faff718f35d.jpg",
+      "n_gt": 7,
+      "n_pred": 15,
+      "tp": 5,
+      "fp": 10,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1151am_frame_11_left_jpg.rf.8deb45af96070ed2c4f19329b97da8a4.jpg",
+      "n_gt": 12,
+      "n_pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1151am_frame_15_right_jpg.rf.7d8ec78f6a95f01927764e3f16b296f1.jpg",
+      "n_gt": 2,
+      "n_pred": 1,
+      "tp": 0,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1151am_frame_9_right_jpg.rf.111066360383286b7647c7720c2b3789.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1202pm_frame_1_left_jpg.rf.d3ff84702486d9dfdce1856642e8e667.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 4,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1202pm_frame_25_left_jpg.rf.97b3a4a88fadca39830f64c71055b83f.jpg",
+      "n_gt": 4,
+      "n_pred": 3,
+      "tp": 1,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1202pm_frame_30_right_jpg.rf.eb680f841f5ce7661d630fc4b27834d0.jpg",
+      "n_gt": 1,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1222pm_frame_4_left_jpg.rf.dfda50f151aea66f361fbeb718857406.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 4,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1241pm_frame_21_left_jpg.rf.150bed0e4cfbf47ea7350a81ee3b2d37.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1252pm_frame_18_left_jpg.rf.0e878da7052728f30331ef9cb3709592.jpg",
+      "n_gt": 10,
+      "n_pred": 7,
+      "tp": 4,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SaltCreekOverview_2021_02_19_1252pm_frame_20_left_jpg.rf.3f5bf06e82f941a3ed59ef669f737f5e.jpg",
+      "n_gt": 10,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0104pm_frame_10_left_jpg.rf.a8a3f2cea92e71a3a5e1cf683ae3c32d.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0104pm_frame_11_right_jpg.rf.b2022605a8bf93a479b5207da8a8994d.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0104pm_frame_15_right_jpg.rf.4ba7fd88edd459ecef73eb212d3af41c.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 1,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0104pm_frame_4_right_jpg.rf.9628c31f396fcaf54f1fb482de3a470b.jpg",
+      "n_gt": 5,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0114pm_frame_13_right_jpg.rf.6313e09fcee14d19becba112b1da95ed.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0114pm_frame_15_left_jpg.rf.4a1b6db5ee05322b097544e48db875de.jpg",
+      "n_gt": 2,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0114pm_frame_16_left_jpg.rf.e64f468a0ca2ac787801479aaa47fe75.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0114pm_frame_30_right_jpg.rf.8305f8fdb573cfc071b46fbe6f7b2f6e.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0114pm_frame_31_right_jpg.rf.fc6dd9f2d92670d048429d1a97063d5f.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 3,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0124pm_frame_9_right_jpg.rf.558619f1bef249e8773a5fa07da4db73.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0134pm_frame_24_right_jpg.rf.4b9be1fc6b70328004b9d595d6afb3e5.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0134pm_frame_27_right_jpg.rf.fd212fd45b2b92ff98e408a4f40d8883.jpg",
+      "n_gt": 4,
+      "n_pred": 6,
+      "tp": 3,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0144pm_frame_19_left_jpg.rf.27667d0c9d11cd2b22b0eafdec5513ec.jpg",
+      "n_gt": 4,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0144pm_frame_25_right_jpg.rf.670dc5fe1d8bb4298992fb9487b909d2.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0144pm_frame_4_left_jpg.rf.4b1a7fa9a3b57ae89a0cdc141f8fd01e.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0144pm_frame_9_left_jpg.rf.f0c873cbfe4243eeeadcb5dffef944d4.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0154pm_frame_14_right_jpg.rf.83957fa8fe91aaae3fc0669fc77596ee.jpg",
+      "n_gt": 7,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0154pm_frame_29_left_jpg.rf.070ce951d768240e7799840277b1fda6.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_0154pm_frame_2_left_jpg.rf.71077c5f5cd9eb37129df998fe3059d1.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1104am_frame_29_left_jpg.rf.ab16fb89f1f7ca6bc7152cb7315c8acc.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1104am_frame_29_right_jpg.rf.d4f82ad09d5d87faaef1eed23d179e50.jpg",
+      "n_gt": 9,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1104am_frame_30_left_jpg.rf.90ed1c642348fcb9bee8736473a42a74.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1104am_frame_6_right_jpg.rf.1b5eb327dd6ddbeaeb419ffcb14115f4.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1104am_frame_8_right_jpg.rf.a238dd4f22b606ec2eda611b35379773.jpg",
+      "n_gt": 8,
+      "n_pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1114am_frame_12_left_jpg.rf.d8b75e781b6069e4dc964de07e159a57.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1114am_frame_4_right_jpg.rf.6ac1d1dae7688c4ccc9b6376354280c0.jpg",
+      "n_gt": 8,
+      "n_pred": 10,
+      "tp": 7,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1124am_frame_1_right_jpg.rf.2a4caaad05a2ddbfd1012a69eb045d90.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 10,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1124am_frame_25_left_jpg.rf.62d1f015b56865b7dc093e6217d61313.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1134am_frame_13_left_jpg.rf.c12505a32457b46b0766a4aad8a8b245.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1134am_frame_1_left_jpg.rf.a22d04da605cc49ebd6c9eb9f8e65478.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1134am_frame_23_right_jpg.rf.74caebd1bbe8bd8ffcfe6ab5f20e66ca.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1134am_frame_28_left_jpg.rf.81046002db8b20979dc2c03d69b082d1.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1134am_frame_8_left_jpg.rf.1bc48e422f231af29455970ed16f659f.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1144am_frame_1_left_jpg.rf.51a989ff1929dd2c7b1a49d302a65a47.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1154am_frame_19_left_jpg.rf.8d0df43ab1f50b3f416bc2b5a2b3a8d2.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1154am_frame_28_left_jpg.rf.b4c90ab77053f3f7b42e56909e9a3860.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1204pm_frame_31_right_jpg.rf.cc4bf1b4a62f125dcd400bca06d779aa.jpg",
+      "n_gt": 7,
+      "n_pred": 6,
+      "tp": 3,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1204pm_frame_7_left_jpg.rf.2ef899853cd67ac9db2a1d9967cbddd1.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1214pm_frame_24_left_jpg.rf.d27a84fc60c9b73c90f0983e00904fee.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1214pm_frame_5_left_jpg.rf.cf55b97025170bf9fd015f9ac9f37dcd.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1234pm_frame_12_right_jpg.rf.d803429689a76ba2598fdef0242b8bc3.jpg",
+      "n_gt": 8,
+      "n_pred": 9,
+      "tp": 7,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1234pm_frame_6_left_jpg.rf.f0984713cf7608e2d2274f3e0f0b622c.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1244pm_frame_17_left_jpg.rf.8ac18df3a6eeb66172d638118e93c66c.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1244pm_frame_22_right_jpg.rf.47b2428840afdd6a9085403f01efc15e.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1244pm_frame_2_right_jpg.rf.a911950d099677b98fdad702b16c7c76.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 5,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1244pm_frame_31_right_jpg.rf.9c0eac31ba540f4f0464a20551566ff7.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1244pm_frame_4_left_jpg.rf.4629049e3c6c7051486f4fd2ec1b7028.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1254pm_frame_12_left_jpg.rf.60db52f9161a33e342ac5a2aa2235742.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SanClementeStateBeach_2021_02_19_1254pm_frame_3_left_jpg.rf.713f0c156e525eea72a9757b1cc0bbc2.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0106pm_frame_10_right_jpg.rf.cf84bbc906b30cf27b00a891b8950ffd.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0106pm_frame_12_left_jpg.rf.73b22d110aa7d558731fd7d442e776ff.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0116pm_frame_19_right_jpg.rf.81ad17994ed8e50fbfe8f88cc7f13e3a.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0116pm_frame_30_right_jpg.rf.af1e90a1fcfda092e6f81166af358f07.jpg",
+      "n_gt": 4,
+      "n_pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0136pm_frame_12_left_jpg.rf.3270f98356cf492233ea6de12848bba6.jpg",
+      "n_gt": 14,
+      "n_pred": 14,
+      "tp": 13,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0136pm_frame_17_right_jpg.rf.a0b537704fd338baf5bfa83a8610d84c.jpg",
+      "n_gt": 4,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0136pm_frame_3_left_jpg.rf.ad4964d4398e2e1a355f4759aad218db.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 11,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0146pm_frame_21_left_jpg.rf.5fa30e1868d0c6b9733a4abc120359dd.jpg",
+      "n_gt": 11,
+      "n_pred": 10,
+      "tp": 10,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0146pm_frame_21_right_jpg.rf.b10a62e917781abb5de91e962a9a6efe.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0146pm_frame_22_left_jpg.rf.331698d741cb6435b7aaddaf2f7b8e86.jpg",
+      "n_gt": 20,
+      "n_pred": 22,
+      "tp": 20,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0146pm_frame_22_right_jpg.rf.fb3b408bcf808f1cda2f1a3b4bf5a307.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0146pm_frame_28_left_jpg.rf.abd96050cafbe6dd809d718b1ded2f86.jpg",
+      "n_gt": 16,
+      "n_pred": 16,
+      "tp": 16,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0156pm_frame_15_left_jpg.rf.396f7ee870505fc954e21fa2997f2678.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0156pm_frame_20_left_jpg.rf.0e0dc3191b7ffe156dba1782bfa5d3fe.jpg",
+      "n_gt": 10,
+      "n_pred": 11,
+      "tp": 8,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_0156pm_frame_5_right_jpg.rf.7959383d6cf503fb5a427dbd3832244e.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1106am_frame_6_right_jpg.rf.17883600f5e7c8265388496a47d87d8f.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1116am_frame_7_left_jpg.rf.0a9a00ddfa1ab164a97aeacea495db02.jpg",
+      "n_gt": 15,
+      "n_pred": 15,
+      "tp": 14,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1126am_frame_19_left_jpg.rf.62c55ea61ee13ec24b7a9d4608913379.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1126am_frame_19_right_jpg.rf.f4b7dac50aebd958c4f6ed1e712493d3.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1126am_frame_6_left_jpg.rf.203947899de130ba10b808b89432e21c.jpg",
+      "n_gt": 13,
+      "n_pred": 14,
+      "tp": 13,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1126am_frame_6_right_jpg.rf.2e3832769801cb6d20797af8dbd7a698.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1136am_frame_10_right_jpg.rf.956053a2349cd07595906c9503c5987a.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1136am_frame_24_right_jpg.rf.73856c5e266b6a6e7cd31278ffa1f23a.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1136am_frame_30_left_jpg.rf.84f5cbdcbb744cd9443a4d4cef725b56.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 6,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1136am_frame_5_right_jpg.rf.6c9131f1ce2ea5f581d87ae499ad7b93.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1136am_frame_8_left_jpg.rf.9de6fd42f60e18ee30d84da4293a28e4.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1146am_frame_11_right_jpg.rf.0ba603f47f7baf6d0498633ac4aa62e9.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1146am_frame_25_right_jpg.rf.3380d9e54c4695260892b611dea25112.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1156am_frame_13_left_jpg.rf.3d2e37f1a1faf8c3d3d632102103221c.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 5,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1156am_frame_13_right_jpg.rf.d9e02ea579b550aadd3a5fcbf18b5e50.jpg",
+      "n_gt": 2,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1206pm_frame_1_left_jpg.rf.887db3069c03b4f1ef658da666868a09.jpg",
+      "n_gt": 10,
+      "n_pred": 11,
+      "tp": 9,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1216pm_frame_19_right_jpg.rf.d3a30721b95554dc8b7c2cccadfc3603.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1216pm_frame_20_left_jpg.rf.1f875bc3cef77cf06876d7faa25712bc.jpg",
+      "n_gt": 6,
+      "n_pred": 8,
+      "tp": 5,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1216pm_frame_26_left_jpg.rf.0ca2ba9e8fe95ba63ef2a09d2fa600b5.jpg",
+      "n_gt": 4,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1216pm_frame_30_left_jpg.rf.7260aac03bd94bcc43e7ea2e88d23bf0.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1226pm_frame_10_right_jpg.rf.1f1778283d00daf6f75580a202d97cfa.jpg",
+      "n_gt": 3,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1226pm_frame_18_left_jpg.rf.fa155bcdca7ee757762331fea63f223a.jpg",
+      "n_gt": 10,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1226pm_frame_7_right_jpg.rf.4baafd73e7ed9e5bceb28730a5f505d2.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1236pm_frame_11_left_jpg.rf.37ca6d0cc54dd1c2909383bb01f3d379.jpg",
+      "n_gt": 16,
+      "n_pred": 17,
+      "tp": 14,
+      "fp": 3,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1236pm_frame_9_right_jpg.rf.7b00f80a234ecf3c44462c213cc1770f.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1246pm_frame_13_left_jpg.rf.ac4c9fa508642e030c0b9e2f8967a097.jpg",
+      "n_gt": 11,
+      "n_pred": 13,
+      "tp": 11,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "SteamerLane_2021_02_19_1246pm_frame_6_right_jpg.rf.ee55226b7e7cf9451ea45b544e60302b.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_0102pm_frame_6_left_jpg.rf.121afe102f549952a1616eeab0cb84f8.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_0112pm_frame_20_left_jpg.rf.13dd6bd922579ddab695db8e873ab19e.jpg",
+      "n_gt": 5,
+      "n_pred": 4,
+      "tp": 3,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0112pm_frame_21_left_jpg.rf.21f8ad037f45e88406c8140cebca1b31.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0112pm_frame_4_left_jpg.rf.acbdc525847dab5523231e3fa17ac73f.jpg",
+      "n_gt": 6,
+      "n_pred": 8,
+      "tp": 6,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0122pm_frame_14_right_jpg.rf.25143d080909b68f966e7a125b257be6.jpg",
+      "n_gt": 2,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0122pm_frame_29_left_jpg.rf.784fd0173ab4571fc8ef53eb4862c0ab.jpg",
+      "n_gt": 5,
+      "n_pred": 8,
+      "tp": 4,
+      "fp": 4,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0122pm_frame_4_left_jpg.rf.6ea5bc491cf1fdda9208da39e97e9cf1.jpg",
+      "n_gt": 5,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0132pm_frame_13_left_jpg.rf.1f15fd992d345828244376b8da9cc9c4.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0132pm_frame_16_left_jpg.rf.4b1a1a6f1aab2ea55aff0bb8c321796d.jpg",
+      "n_gt": 2,
+      "n_pred": 4,
+      "tp": 2,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_0142pm_frame_29_left_jpg.rf.4227ba6b3ebeb35d531718234e861094.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_0142pm_frame_29_right_jpg.rf.2857e4d2b7af824d6a53e0d49e8ce945.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0142pm_frame_30_right_jpg.rf.1dd0d26f59d5415e5c3286a7c7405fed.jpg",
+      "n_gt": 1,
+      "n_pred": 2,
+      "tp": 1,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0152pm_frame_18_left_jpg.rf.cb423a6b3e6bf104d6efb7045bdb5809.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_0152pm_frame_26_right_jpg.rf.cfe9d17cb9d4d4cf554daa6fbe0f3275.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_0152pm_frame_9_left_jpg.rf.c78ab43ec487a75d425fae65ecfdc662.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1101am_frame_6_left_jpg.rf.21dfd0b328c7878a06a59e3d4f311868.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1101am_frame_8_left_jpg.rf.a388385f3e49d4fabb6dedeb0cba3474.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1111am_frame_17_right_jpg.rf.42e23bfdaa37dd132f7d096b91de8f94.jpg",
+      "n_gt": 2,
+      "n_pred": 4,
+      "tp": 2,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1111am_frame_24_right_jpg.rf.ec07cef4d4783b9e2cf7b8bbcd137b22.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1121am_frame_27_left_jpg.rf.714cf849c4f6355c93f47e963436a868.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1121am_frame_4_left_jpg.rf.99539927802aad88000471a2b22afc2d.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1131am_frame_10_right_jpg.rf.1cc58fbb93d7e9ddc490e94020a71df8.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1131am_frame_22_left_jpg.rf.12024ff30e04a306b7764c61b86ee949.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1131am_frame_25_right_jpg.rf.0c0edace497bf3c4e66942ae440c1448.jpg",
+      "n_gt": 8,
+      "n_pred": 10,
+      "tp": 8,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1131am_frame_5_right_jpg.rf.7219d9839b7aa962008a162509c9d3c2.jpg",
+      "n_gt": 6,
+      "n_pred": 8,
+      "tp": 5,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1141am_frame_14_left_jpg.rf.2550fbf71625e65adae70780a5a88f83.jpg",
+      "n_gt": 0,
+      "n_pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1152am_frame_10_right_jpg.rf.ace5df5694c030022bf20addba2ca692.jpg",
+      "n_gt": 4,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1152am_frame_7_right_jpg.rf.09b084ebeb25c0f71843174ed2548873.jpg",
+      "n_gt": 5,
+      "n_pred": 8,
+      "tp": 5,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1202pm_frame_10_left_jpg.rf.b8db13b075d2486910f23406bc595a97.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1202pm_frame_29_left_jpg.rf.f43bb030ba53ea79a70855cb38bec59b.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1202pm_frame_4_left_jpg.rf.e4526e79c9bd593ec140cd99e223ba06.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1212pm_frame_21_right_jpg.rf.34320f8739c55b32fd941bd77e05e540.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1212pm_frame_31_right_jpg.rf.aa6c7a8fa438b5793ba217db7534a667.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1222pm_frame_17_left_jpg.rf.a2245713e079e7aefb8531886da8e02a.jpg",
+      "n_gt": 0,
+      "n_pred": 3,
+      "tp": 0,
+      "fp": 3,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1232pm_frame_5_right_jpg.rf.08223ed8b807f3bfc4a86951818a0532.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1232pm_frame_7_right_jpg.rf.f0483551d2de1fdc59f36c122bd762e2.jpg",
+      "n_gt": 3,
+      "n_pred": 4,
+      "tp": 2,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1242pm_frame_27_left_jpg.rf.033cb0f92ee492d3f79898932414af71.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 5,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1252pm_frame_20_right_jpg.rf.fecd00ef797ce2cb71a6fbe756c2cdee.jpg",
+      "n_gt": 5,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "Strands_2021_02_19_1252pm_frame_25_right_jpg.rf.88b4bb6ef61b45538e2f155fae96d16a.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "Strands_2021_02_19_1252pm_frame_26_left_jpg.rf.5b29d5247624120673f3e8b284eef0ca.jpg",
+      "n_gt": 5,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0104pm_frame_12_left_jpg.rf.b0e3b7c7badc47a46dbee6e6f5cc3625.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0114pm_frame_14_left_jpg.rf.5aebf7046c35ddd063de52af719b77ba.jpg",
+      "n_gt": 6,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0114pm_frame_22_right_jpg.rf.c33e123d5ed6719a80e81ec4171bbdbb.jpg",
+      "n_gt": 9,
+      "n_pred": 12,
+      "tp": 9,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0114pm_frame_24_left_jpg.rf.ca621e6f79e9d9b00c055e99e8b1efb0.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0114pm_frame_30_right_jpg.rf.e5de77974148939596dea3e31d53bffa.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0114pm_frame_5_left_jpg.rf.39d5ba4a1178107fd643bf4b67bb3c8f.jpg",
+      "n_gt": 3,
+      "n_pred": 5,
+      "tp": 3,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0124pm_frame_13_right_jpg.rf.7740ee71203107de2df7cff0b3e337b0.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0134pm_frame_13_right_jpg.rf.9de8d6ef9fc1a2b45fa83174fda7c054.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0134pm_frame_1_right_jpg.rf.99181bfa6d2e5b5dd91365df73ea9c0d.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_0154pm_frame_14_right_jpg.rf.98f4dad67053b319a06b8f4d015ed0e8.jpg",
+      "n_gt": 10,
+      "n_pred": 10,
+      "tp": 4,
+      "fp": 6,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1104am_frame_15_left_jpg.rf.1b8bdfbdfe02a8dbe13b4bc3a9d530b1.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1104am_frame_23_left_jpg.rf.a8ab07e3f702ae96e5be0c6c7a6fe429.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1114am_frame_19_right_jpg.rf.c7c767932df5a605bdc82969ccee84fa.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1124am_frame_19_right_jpg.rf.1d33b6679e679f9bb2beb1f7a8cbe9f5.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1124am_frame_5_right_jpg.rf.427e500549ebac6c736129538637ec46.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1134am_frame_15_left_jpg.rf.9b69208868bdad77ad15ee5de9986a71.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1134am_frame_3_left_jpg.rf.c3cc6c068bc68d8e725716081691614b.jpg",
+      "n_gt": 8,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1134am_frame_3_right_jpg.rf.172b4cf527ac1d04efcb37e3d1e508a4.jpg",
+      "n_gt": 8,
+      "n_pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1154am_frame_18_right_jpg.rf.4b1f64e310dafbeb9aac3a3aa77e66f8.jpg",
+      "n_gt": 10,
+      "n_pred": 13,
+      "tp": 10,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1154am_frame_28_left_jpg.rf.a129914c6eab8c17f0abcd92e448a49c.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1204pm_frame_20_right_jpg.rf.6386f7a5b5332821433e7a9bf9affd46.jpg",
+      "n_gt": 4,
+      "n_pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1204pm_frame_5_left_jpg.rf.6c72f811d6fd3398103c767b02eeed52.jpg",
+      "n_gt": 5,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1214pm_frame_13_left_jpg.rf.046c5c5cd47b1e982fd0267cefdd7017.jpg",
+      "n_gt": 11,
+      "n_pred": 11,
+      "tp": 10,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1214pm_frame_21_left_jpg.rf.9d536bc8e409c71fe04e9e7ebce5c1d2.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1224pm_frame_21_left_jpg.rf.0b522570223b251b3333c967524fc9de.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1224pm_frame_23_right_jpg.rf.e33d42d572e41472ae49b8d94f58fb48.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1224pm_frame_28_right_jpg.rf.7405af6a88eb9118f1df5c7394a913cb.jpg",
+      "n_gt": 9,
+      "n_pred": 10,
+      "tp": 9,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1234pm_frame_1_left_jpg.rf.529671c8a5b5a0e637f2a1e5bca43049.jpg",
+      "n_gt": 9,
+      "n_pred": 8,
+      "tp": 6,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1234pm_frame_24_right_jpg.rf.0be4b4744e9e44832cabc18d93ad92df.jpg",
+      "n_gt": 11,
+      "n_pred": 12,
+      "tp": 11,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1234pm_frame_27_left_jpg.rf.9ddb7221e0d385a413cbe78a1f8a97be.jpg",
+      "n_gt": 4,
+      "n_pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1244pm_frame_11_left_jpg.rf.c1932246589f166d01c19dee373a6d77.jpg",
+      "n_gt": 6,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1244pm_frame_11_right_jpg.rf.0c8fd806e428dc63cd0961ced1d43cb5.jpg",
+      "n_gt": 8,
+      "n_pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1244pm_frame_30_left_jpg.rf.44baca97b85983c0c15bf6e8576a3f86.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "TStreetOverview_2021_02_19_1244pm_frame_6_right_jpg.rf.465bc1198f7fc0064d3d9bb679b2faab.jpg",
+      "n_gt": 9,
+      "n_pred": 9,
+      "tp": 9,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0103pm_frame_1_left_jpg.rf.1c477d68de8ed9b3276304f7f1163822.jpg",
+      "n_gt": 13,
+      "n_pred": 16,
+      "tp": 12,
+      "fp": 4,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0113pm_frame_1_left_jpg.rf.82c8ccf28ab2441110986976305cd1bf.jpg",
+      "n_gt": 14,
+      "n_pred": 20,
+      "tp": 14,
+      "fp": 6,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0123pm_frame_11_left_jpg.rf.2ec3e069f2e76710fb33ec41980604dd.jpg",
+      "n_gt": 14,
+      "n_pred": 15,
+      "tp": 14,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0123pm_frame_12_right_jpg.rf.ed4831d009d9daaa839630a12368cd2f.jpg",
+      "n_gt": 5,
+      "n_pred": 5,
+      "tp": 5,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0133pm_frame_21_left_jpg.rf.3b781550715e1a85359fbd23f8eab8f0.jpg",
+      "n_gt": 15,
+      "n_pred": 16,
+      "tp": 15,
+      "fp": 1,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0133pm_frame_23_right_jpg.rf.a65bdc2785aed728081e45a6b291fe1a.jpg",
+      "n_gt": 7,
+      "n_pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0133pm_frame_5_left_jpg.rf.a3b7fe48407417853cbdbba8564bc919.jpg",
+      "n_gt": 15,
+      "n_pred": 17,
+      "tp": 15,
+      "fp": 2,
+      "lowC": false,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0143pm_frame_20_left_jpg.rf.1c8f49d6948150ab168913c26f5b62d9.jpg",
+      "n_gt": 11,
+      "n_pred": 14,
+      "tp": 11,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0143pm_frame_21_right_jpg.rf.02b031d02b6fa5c77ac806e0e07ec18b.jpg",
+      "n_gt": 7,
+      "n_pred": 8,
+      "tp": 7,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0153pm_frame_12_right_jpg.rf.8520e488e65ecf794d54708143420671.jpg",
+      "n_gt": 4,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_0153pm_frame_27_right_jpg.rf.571fa7490018d43820073a6fa5e0c124.jpg",
+      "n_gt": 5,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1103am_frame_14_right_jpg.rf.8db8aa36636b5e7cdce15424e4929c73.jpg",
+      "n_gt": 9,
+      "n_pred": 10,
+      "tp": 8,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1103am_frame_21_right_jpg.rf.24fa30e68194e78fb55594224c2c0b39.jpg",
+      "n_gt": 12,
+      "n_pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1103am_frame_2_right_jpg.rf.784e5a43084c82ad610930b365cdb1d8.jpg",
+      "n_gt": 3,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1103am_frame_7_right_jpg.rf.f05387119483ee449fe0719e1df91bf2.jpg",
+      "n_gt": 8,
+      "n_pred": 7,
+      "tp": 6,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1103am_frame_8_left_jpg.rf.852d98c1efdf27edc918a995bbbebc0b.jpg",
+      "n_gt": 18,
+      "n_pred": 21,
+      "tp": 16,
+      "fp": 5,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1123am_frame_16_left_jpg.rf.84ce4e7f04c9ad2acb58a8e71d99b18c.jpg",
+      "n_gt": 15,
+      "n_pred": 16,
+      "tp": 13,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1123am_frame_22_left_jpg.rf.f044f56fa6bd0e67af9781faa0eecff8.jpg",
+      "n_gt": 25,
+      "n_pred": 26,
+      "tp": 24,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1123am_frame_22_right_jpg.rf.874a2882ebd01339a04965266f2dbbdc.jpg",
+      "n_gt": 6,
+      "n_pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1123am_frame_8_right_jpg.rf.f4e71649ccb9d8e23f948b38e2749c82.jpg",
+      "n_gt": 2,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1133am_frame_24_right_jpg.rf.43e2d7258fefa9a943f581e965a7ad16.jpg",
+      "n_gt": 2,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1143am_frame_27_left_jpg.rf.a7b32465f983ce5cea4bc6c624f165f4.jpg",
+      "n_gt": 18,
+      "n_pred": 19,
+      "tp": 18,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1153am_frame_1_left_jpg.rf.4a2572dd20ad851cb1018d6add13a984.jpg",
+      "n_gt": 18,
+      "n_pred": 18,
+      "tp": 16,
+      "fp": 2,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1153am_frame_5_left_jpg.rf.4944ba831e32b32683d10fdafac476b6.jpg",
+      "n_gt": 18,
+      "n_pred": 20,
+      "tp": 18,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1203pm_frame_9_right_jpg.rf.cea62afe4fd9390a142d78c0d5647090.jpg",
+      "n_gt": 2,
+      "n_pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1213pm_frame_19_left_jpg.rf.44dec999c13da54ba1aa6ec5192f4c18.jpg",
+      "n_gt": 18,
+      "n_pred": 20,
+      "tp": 18,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1213pm_frame_31_right_jpg.rf.56ac5e5e28206a54212ee45fa714314c.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1213pm_frame_7_right_jpg.rf.ef3f4b83558505028cbaeec4bdf599d4.jpg",
+      "n_gt": 3,
+      "n_pred": 4,
+      "tp": 3,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1223pm_frame_16_right_jpg.rf.cacd677aa3046c2191ee6f526df3dae1.jpg",
+      "n_gt": 3,
+      "n_pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1233pm_frame_29_right_jpg.rf.dd1c5ea60612ad91f61261da616eba24.jpg",
+      "n_gt": 4,
+      "n_pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "lowC": false,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1243pm_frame_12_left_jpg.rf.3c9e52c38ce2d4aa8b6d3892cd742f53.jpg",
+      "n_gt": 14,
+      "n_pred": 17,
+      "tp": 14,
+      "fp": 3,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1243pm_frame_12_right_jpg.rf.5e60c9ad64db1a9b9a0d388af8c2dd18.jpg",
+      "n_gt": 2,
+      "n_pred": 3,
+      "tp": 2,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1243pm_frame_27_left_jpg.rf.fef731d2ac37120d93106f1231223d22.jpg",
+      "n_gt": 20,
+      "n_pred": 22,
+      "tp": 19,
+      "fp": 3,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1243pm_frame_27_right_jpg.rf.9e74d88ce23ec7333ee30517c469da0c.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 0,
+      "fp": 1,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1243pm_frame_2_left_jpg.rf.ed93683b8fed09f7f3e6bbd765c9b52f.jpg",
+      "n_gt": 15,
+      "n_pred": 16,
+      "tp": 14,
+      "fp": 2,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1253pm_frame_22_left_jpg.rf.b8526de2d053d8c9e06f47a56069ad1a.jpg",
+      "n_gt": 19,
+      "n_pred": 19,
+      "tp": 19,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1253pm_frame_27_right_jpg.rf.685be01d656f7fe0b3f595759ebc9c42.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": true
+    },
+    {
+      "name": "UpperTrestles_2021_02_19_1253pm_frame_9_left_jpg.rf.df7848ab02d9c575a5104a8dd49db2cb.jpg",
+      "n_gt": 18,
+      "n_pred": 17,
+      "tp": 17,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "VenicePierSouthside_2021_03_30_1103am_frame_14_right_jpg.rf.200bc5a626bff0dacc0514f6fd037192.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    },
+    {
+      "name": "VenicePierSouthside_2021_03_30_1103am_frame_28_right_jpg.rf.7d3afd3dfa50b0503e614678f80d374a.jpg",
+      "n_gt": 1,
+      "n_pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "lowC": true,
+      "glare": false
+    }
+  ],
+  "sec_per_img": 0.4080711206263938,
+  "overall": {
+    "images": 370,
+    "gt_boxes": 3144,
+    "recall": 0.8508269720101781,
+    "count_error": 0.9297297297297298,
+    "count_bias": 0.07567567567567568,
+    "false_det_per_img": 1.3432432432432433
+  },
+  "low_C": {
+    "images": 177,
+    "gt_boxes": 1447,
+    "recall": 0.8058051140290255,
+    "count_error": 1.1751412429378532,
+    "count_bias": 0.06779661016949153,
+    "false_det_per_img": 1.655367231638418
+  },
+  "high_C": {
+    "images": 193,
+    "gt_boxes": 1697,
+    "recall": 0.8892162639952857,
+    "count_error": 0.7046632124352331,
+    "count_bias": 0.08290155440414508,
+    "false_det_per_img": 1.0569948186528497
+  },
+  "glare": {
+    "images": 103,
+    "gt_boxes": 882,
+    "recall": 0.8503401360544217,
+    "count_error": 0.912621359223301,
+    "count_bias": 0.46601941747572817,
+    "false_det_per_img": 1.7475728155339805
+  },
+  "no_glare": {
+    "images": 267,
+    "gt_boxes": 2262,
+    "recall": 0.8510167992926614,
+    "count_error": 0.9363295880149812,
+    "count_bias": -0.0749063670411985,
+    "false_det_per_img": 1.1872659176029963
+  }
+}

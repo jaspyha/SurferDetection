@@ -1,12 +1,27 @@
-# Local datasets and generated training artifacts
+# Local datasets and generated artifacts (the labeled phone set is kept)
 data/*
 !data/surfer_labels_result/
 !data/surfer_labels_result/images/
 !data/surfer_labels_result/labels/
 data/surfer_labels_result/preview/
 data/surfer_labels_result/.DS_Store
+.DS_Store
+.venv/
+.env
 runs/
 *.pt
 *.onnx
 SurferDetection_phone_test_bundle.zip*
 
+# Third-party code cloned locally (SHIQ is tracked separately)
+third_party/specular-removal/
+third_party/Zero-DCE_extension/
+
+# Logs, caches, LaTeX build files
+*.log
+__pycache__/
+report/*.aux
+report/*.out
+report/*.blg
+report/*.bbl
+report/overleaf.zip

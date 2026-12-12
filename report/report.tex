@@ -1,0 +1,381 @@
+\documentclass{article}
+\usepackage{spconf,amsmath,graphicx,booktabs,multirow,tikz,url}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[hidelinks]{hyperref}
+
+\title{IMPROVING SURFER COUNTING IN SURF CAMERA IMAGES\\WITH LOW CONTRAST AND SUN GLARE}
+\name{Jasper Ha, Ying Gao}
+\address{Department of Electrical and Computer Engineering, University of California San Diego\\\{jyha, yig071\}@ucsd.edu}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Shore-based surf cameras offer a low-cost way to count surfers automatically, but two environmental artifacts degrade detection: \emph{low contrast}, as surfers in black wetsuits blend into dark water, and \emph{sun glare}, as specular reflections saturate the image and either hide surfers or imitate them. This project evaluates whether correcting these artifacts before detection improves surfer counts. A YOLO11s detector is trained on the Surfline Surfer Spotting dataset and then frozen, so that any change in performance is attributable to preprocessing alone. For low contrast we evaluate CLAHE (classical), Zero-DCE++ in pretrained and surf-adapted form (deep learning), and a morphological top-hat filter; for sun glare we evaluate HSV glare masking with Telea inpainting (classical) and the M2-Net highlight-removal network (deep learning); and we evaluate both orders of combining the two corrections. Methods are compared on 370 held-out Surfline frames and on 96 iPhone photographs that we collected and annotated at La Jolla, using count error, false detections, recall and mAP with paired bootstrap confidence intervals. No correction reduces the baseline count error of 0.86 surfers per image. Classical contrast enhancement increases it significantly (CLAHE: 1.08) by amplifying swell texture into false detections, glare correction is statistically neutral, and the surf-adapted Zero-DCE++ is the only method that reduces false detections (1.45 to 1.34 per image), at a cost in recall.
+\end{abstract}
+
+\begin{keywords}
+Surfer counting, low-contrast enhancement, specular highlight removal, object detection, CLAHE, Zero-DCE++
+\end{keywords}
+
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Knowing how many people are in the water at a surf break is valuable to several groups. Lifeguards use crowd levels to position staff and anticipate rescues; surf-forecasting services report crowd conditions alongside wave forecasts; and coastal managers use occupancy data to plan beach access, parking and safety staffing. Most popular breaks are already filmed continuously by surf cameras, so an automatic counter could run on existing infrastructure at negligible cost. The same task arises for drones and robotic boats used in beach patrol, which operate under the same lighting conditions.
+
+The marine environment makes this task difficult. A surfer sitting on a board occupies only a few pixels in a wide-angle camera view: a head, shoulders and part of a black wetsuit, seen against dark water of nearly the same brightness. Overcast skies, early mornings and evenings reduce this difference further. When the sun is low over the water, as it is every afternoon on west-facing California beaches, the waves reflect sunlight directly into the camera; the sensor saturates and records pure white. These two artifacts corrupt the data in different ways. \emph{Low contrast} causes missed detections and therefore undercounts. \emph{Sun glare} causes errors in both directions: surfers inside a glare patch are lost, while bright glints on wave crests can be detected as surfers, producing overcounts. For a crowd-monitoring system, either error propagates directly into the reported number.
+
+A natural remedy is to correct each image before detection: to stretch local contrast so that dark surfers stand out from the water, and to remove saturated glare by filling it from the surrounding water. Image enhancement methods for both problems are well established, but they are usually evaluated by visual quality or by full-reference image metrics. For this application the relevant question is whether enhancement improves the downstream \emph{count}. We address this question with a controlled protocol: a single detector is trained once on unprocessed images and kept fixed, and each correction is inserted in front of it. Any change in count error, false detections or recall is therefore caused by the correction alone.
+
+The main result is that none of the evaluated corrections improves the count relative to the unprocessed baseline. Classical contrast enhancement degrades performance significantly, because it amplifies swell lines and ripples at the same spatial scale as distant surfers; glare correction leaves performance unchanged; and a Zero-DCE++ model adapted to surf imagery is the only method that reduces false detections, although its loss of recall offsets the gain. Retraining the detector on corrected images also fails to surpass the baseline. These results indicate that, for a detector trained on representative surf imagery, generic enhancement adds little information, and that improvements are more likely to come from detector-aware or task-specific processing.
+
+% =====================================================================
+\section{Literature Review}
+\label{sec:lit}
+
+\subsection{Detecting surfers and beachgoers}
+Two-stage and single-stage deep detectors such as Faster R-CNN and SSD have been applied to detect people on beaches~\cite{chev}, and the SeaDronesSee benchmark provides drone imagery of swimmers and boats in open water~\cite{seadrones}. Surfline released the Surfer Spotting dataset, which contains surf-camera frames with every surfer annotated by a bounding box~\cite{surfline}. Small objects remain a known weakness of modern detectors; slicing-aided inference, which runs the detector on overlapping tiles, is a common remedy~\cite{sahi}. The YOLO family detects all objects in a single forward pass~\cite{yolo}, and its current open-source implementation can be fine-tuned efficiently to a new object class~\cite{ultra}. We are not aware of prior work that measures how contrast or glare correction affects surfer counts.
+
+\subsection{Low contrast}
+\textbf{Classical methods.} Histogram equalization redistributes pixel intensities over the full dynamic range~\cite{pizer}. Applied globally, it tends to over-brighten uniform regions such as the sky and amplify noise. Adaptive histogram equalization computes the mapping within local tiles, and contrast-limited adaptive histogram equalization (CLAHE) clips each local histogram to bound the contrast gain and therefore the noise amplification~\cite{zuid}. Other classical approaches include gamma correction, Retinex methods that separate illumination from reflectance~\cite{land,jobson}, and morphological operators such as the top-hat transform, which isolates bright or dark structures smaller than a structuring element.
+
+\textbf{Deep learning methods.} Supervised networks such as RetinexNet learn enhancement from paired low-light and normal-light images~\cite{retinexnet}. EnlightenGAN removes the need for paired data through adversarial training~\cite{egan}. Zero-DCE formulates enhancement as the estimation of pixel-wise brightness curves and trains with non-reference losses only, requiring neither paired nor unpaired reference images~\cite{zdce}; Zero-DCE++ is a lighter and faster variant~\cite{zdcepp}.
+
+\subsection{Sun glare}
+\textbf{Classical methods.} Glare on water is specular reflection, as opposed to the diffuse reflection that carries the water's color. In satellite and aerial ocean imagery, sun glint is removed using a near-infrared band in which water is dark~\cite{hedley}; ordinary RGB cameras do not record this band. For color images, specular and diffuse components can be separated because highlights take the color of the illuminant~\cite{tan}, and a real-time variant uses bilateral filtering~\cite{yang}. A simpler and widely used approach treats saturated pixels as missing data and fills them by inpainting, for example with the Navier--Stokes method~\cite{bertalmio} or Telea's fast marching method~\cite{telea}.
+
+\textbf{Deep learning methods.} Learned methods detect and remove highlights jointly. Fu et al.\ introduced the SHIQ dataset of real images with highlight masks and highlight-free targets and a multi-task network trained on it~\cite{fu}. Wu et al.\ constructed a further real-world dataset for single-image highlight removal~\cite{wu}. M2-Net performs multi-stage highlight detection and removal and is trained across natural, facial and text scenes~\cite{m2net}.
+
+\subsection{Selected methods}
+We select one classical and one deep-learning method per artifact.
+
+\textbf{CLAHE (classical, low contrast).} CLAHE operates in three steps: (1) the image is divided into a grid of tiles; (2) in each tile, the intensity histogram is clipped at a limit, the excess is redistributed uniformly, and the resulting cumulative distribution defines the tile's mapping; (3) mappings of neighboring tiles are bilinearly interpolated to avoid block artifacts. The method has two parameters, the tile grid size and the clip limit, and is fast enough for real-time use.
+
+\textbf{Zero-DCE++ (deep learning, low contrast).} Each normalized pixel value $x\in[0,1]$ is adjusted by a quadratic curve applied iteratively,
+\begin{equation}
+x_{k+1}=x_k+\alpha(\mathbf{p})\,x_k\,(1-x_k),
+\label{eq:curve}
+\end{equation}
+where a lightweight convolutional network predicts the per-pixel parameter $\alpha(\mathbf{p})\in[-1,1]$. Positive values brighten and negative values darken, so the curve can increase the separation between a dark wetsuit and the surrounding water. The network is trained with four non-reference losses (spatial consistency, exposure control, color constancy and illumination smoothness), which makes it possible to adapt it to surf images for which no clean reference exists.
+
+\textbf{Glare masking with Telea inpainting (classical, sun glare).} Glare pixels are very bright and nearly unsaturated in color. In HSV space a glare mask is defined as
+\begin{equation}
+M(\mathbf{p})=\begin{cases}1, & V(\mathbf{p})>\tau_V \text{ and } S(\mathbf{p})<\tau_S\\ 0, & \text{otherwise,}\end{cases}
+\label{eq:mask}
+\end{equation}
+with thresholds $\tau_V$ and $\tau_S$. Telea's method then fills each masked pixel with a weighted average of known neighbors, processing pixels in order of distance from the mask boundary so that the fill propagates inward smoothly~\cite{telea}.
+
+\textbf{M2-Net (deep learning, sun glare).} M2-Net predicts a highlight map and a highlight-free image in a coarse-to-fine, multi-stage architecture~\cite{m2net}. We use it because it outputs an explicit highlight map, which allows the correction to be confined to predicted glare regions, and because it is trained on real photographs of natural scenes rather than synthetic highlights.
+
+% =====================================================================
+\section{Artifacts and Data Collection}
+\label{sec:data}
+
+\subsection{Low contrast}
+In a low-contrast image, a surfer and the surrounding water have nearly the same brightness. We quantify this for each annotated surfer as
+\begin{equation}
+C=\frac{\left|\bar L_{\text{box}}-\bar L_{\text{ring}}\right|}{\sigma_{\text{ring}}},
+\label{eq:C}
+\end{equation}
+where $\bar L_{\text{box}}$ is the mean CIELAB lightness inside the bounding box, and $\bar L_{\text{ring}}$ and $\sigma_{\text{ring}}$ are the mean and standard deviation of lightness in a surrounding ring of width equal to the box size. A small $C$ indicates a surfer that is hard to distinguish from the background. A frame is classified as \emph{low-C} if the median $C$ of its surfers is below the median over the dataset split.
+
+\textbf{Effect on detection.} A detector relies on edges and local intensity changes. When $C$ is small, the features of a surfer are weak relative to the texture of the water, which leads to missed detections, particularly for surfers lying flat on their boards. Contrast enhancement must therefore strengthen the surfer without strengthening the water texture by the same amount.
+
+\subsection{Sun glare}
+Glare depends on the position of the sun, the camera direction and the wave state, and therefore changes from minute to minute. We quantify the amount of glare in a frame as $G$, the fraction of water pixels (below the estimated horizon) that satisfy Eq.~\eqref{eq:mask} with $\tau_V=240$ and $\tau_S=40$. A frame is classified as a \emph{glare} frame if $G\ge 1\%$.
+
+\textbf{Effect on detection.} Glare affects detection in two ways. A surfer inside a saturated patch is replaced by white pixels and cannot be detected, and small bright glints on wave crests resemble compact objects and can trigger false detections. In addition, breaking-wave foam is also bright and nearly white, so glare detectors based on color alone risk masking foam and surfers riding in it.
+
+Fig.~\ref{fig:panel} illustrates both artifacts on a Surfline frame together with the output of the classical corrections.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/panel_surfline.jpg}
+\caption{Classical corrections on a Surfline frame (Lower Trestles). Top: original, CLAHE, glare masking with Telea inpainting, and both (glare correction followed by CLAHE). Middle: enlarged view of the surfers (yellow box). Bottom left: glare mask (red) and estimated horizon (yellow). Bottom right: lightness histogram of the water region. CLAHE increases the RMS contrast of the water from 37.2 to 51.7 but also sharpens swell lines that resemble distant surfers; the glare correction modifies only a small fraction of the pixels.}
+\label{fig:panel}
+\end{figure*}
+
+\subsection{Datasets}
+Table~\ref{tab:data} summarizes the datasets.
+
+\textbf{Surfline Surfer Spotting.} The dataset~\cite{surfline} contains public-domain surf-camera frames from more than ten California surf breaks, including Lower and Upper Trestles, Steamer Lane, Pleasure Point, T-Street and Salt Creek, resized to $640\times640$ pixels with one class, \emph{surfer}. We downloaded the version without Roboflow's brightness and exposure augmentation, so that the images contain only naturally occurring artifacts. We use the provided split of 2592 training, 740 validation and 370 test images; the test set contains 3144 annotated surfers. By the definitions above, 177 test frames are low-C, 193 are high-C, 103 contain glare and 267 do not.
+
+\textbf{La Jolla iPhone dataset.} To evaluate generalization to a different camera and location, we photographed surfers at La Jolla, San Diego, with an iPhone 16 Pro. The images are 12 to 24 megapixels ($4032\times3024$ and $5712\times4284$), with distant surfers occupying only a few pixels.
+
+\textbf{Annotation.} Every box was drawn by hand in Roboflow, with a single class, \emph{surfer}, following the Surfline labeling convention: a tight box around every person in the water with a board, whether paddling, sitting or riding, and no boxes for people on the sand. The resulting set contains 96 images with 422 surfer boxes. It is used exclusively for testing; no training or parameter selection uses it. The set is evenly divided between low-C and high-C images (48 each), while only two images meet the glare criterion.
+
+\begin{table}[t]
+\centering\small
+\caption{Datasets used in this project.}
+\label{tab:data}
+\begin{tabular}{p{1.55cm}p{2.85cm}p{2.4cm}}
+\toprule
+Dataset & Content & Use\\
+\midrule
+Surfline Surfer Spotting~\cite{surfline} & 3702 surf-cam frames, $640^2$; 2592/740/370 split & Detector training (train), selection (val), main test\\
+Surfline subsets & Test frames by $C$ (177 low/193 high) and $G$ (103 glare) & Per-artifact analysis\\
+La Jolla iPhone (ours) & 96 photos, 422 surfer boxes & Test only\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Approach}
+\label{sec:approach}
+
+\subsection{Overall approach}
+Fig.~\ref{fig:pipe} shows the pipeline. A COCO-pretrained YOLO11s detector~\cite{ultra} is fine-tuned on the Surfline training set for 80 epochs at $640\times640$ resolution with batch size 16, reaching a validation mAP@0.5 of 0.874. The color, saturation and brightness augmentations of the training framework are disabled, so that the detector is not trained to be invariant to the photometric changes introduced by the corrections. The weights are then frozen. Each test image is either passed directly to the detector (baseline) or processed by a correction method first. The surfer count is the number of detections with confidence of at least 0.25.
+
+All corrections operate only on the water region. The horizon is estimated as the row with the largest change in mean row brightness, and the corrected water region is blended into the unmodified sky over a narrow band of 1\% of the image height. This prevents the corrections from altering the sky, where contrast enhancement mainly amplifies noise and where there are no surfers.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize,node distance=3.2mm,
+ b/.style={draw,rounded corners=1pt,align=center,minimum height=8mm,inner sep=2pt},
+ f/.style={b,fill=blue!8},a/.style={-{Stealth[length=1.6mm]}}]
+\node[b](in){Input\\image};
+\node[f,right=of in](g){Glare\\correction};
+\node[f,right=of g](c){Contrast\\correction};
+\node[b,right=of c](d){Frozen\\YOLO11s};
+\node[b,right=of d](n){Count \&\\evaluate};
+\draw[a](in)--(g);\draw[a](g)--(c);\draw[a](c)--(d);\draw[a](d)--(n);
+\draw[a,dashed](in.south)--++(0,-5mm)-|(d.south);
+\node[font=\tiny] at ($(g.south)!0.5!(c.south)+(0,-6.5mm)$) {baseline: no correction};
+\draw[a,dotted](c.north)--++(0,3.5mm)-|(g.north);
+\node[font=\tiny] at ($(g.north)!0.5!(c.north)+(0,5.2mm)$) {both orders evaluated};
+\end{tikzpicture}
+\caption{Processing pipeline. The shaded blocks are the corrections under study; the detector and counting stage are fixed. The dashed path is the uncorrected baseline.}
+\label{fig:pipe}
+\end{figure}
+
+\subsection{Low-contrast correction}
+\textbf{CLAHE.} The image is converted to CIELAB, CLAHE is applied to the lightness channel only, and the result is converted back to RGB, which avoids color shifts. We use a clip limit of 2.0 and eight tile columns, with the number of tile rows chosen so that tiles are approximately square. The histograms are computed from the water region only. Fig.~\ref{fig:sweep} shows the effect of the two parameters: higher clip limits strengthen the surfers but strengthen the swell texture to a greater degree, and the selected setting is a compromise between the two.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.66\textwidth]{figures/clahe_sweep.jpg}
+\caption{CLAHE parameter sweep on surfers at Steamer Lane (enlarged). Rows: clip limit 1, 2 and 4; columns: original and 4, 8 and 16 tile columns. Increasing the clip limit darkens the surfers but amplifies swell lines and ripples even more strongly.}
+\label{fig:sweep}
+\end{figure*}
+
+\textbf{Zero-DCE++.} We use the official architecture with eight curve iterations in two configurations. The \emph{pretrained} model uses the published weights, which were trained on low-light indoor and street scenes. The \emph{fine-tuned} model is adapted to surf imagery: starting from the published weights, it is trained for 20 epochs on random $256\times256$ crops of the water region of Surfline training frames, using the original non-reference losses with the target exposure lowered from 0.6 to 0.45, because surf-camera water is mid-tone rather than underexposed. Model selection uses the validation split only.
+
+\textbf{Top-hat filter.} As a surfer-specific classical alternative, we apply a black top-hat transform to the lightness channel with an elliptical structuring element of 2\% of the image width and subtract the response from the lightness. This darkens dark structures smaller than the element, such as surfers, while leaving broader swell troughs unchanged.
+
+Fig.~\ref{fig:methods} summarizes the processing steps of each method.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\tiny,node distance=2.2mm,
+ b/.style={draw,rounded corners=1pt,align=center,minimum height=6.5mm,text width=10.5mm,inner sep=1pt},
+ f/.style={b,fill=blue!8},a/.style={-{Stealth[length=1.2mm]}}]
+\node[font=\scriptsize](la){(a)};
+\node[b,right=1.5mm of la](a1){RGB$\to$\\LAB};
+\node[f,right=of a1](a2){Estimate\\horizon};
+\node[f,right=of a2](a3){CLAHE on\\water $L$};
+\node[b,right=of a3](a4){Blend,\\LAB$\to$RGB};
+\draw[a](a1)--(a2);\draw[a](a2)--(a3);\draw[a](a3)--(a4);
+\node[font=\scriptsize,below=5mm of la](lb){(b)};
+\node[b,right=1.5mm of lb](b1){Pretrained\\Zero-DCE++};
+\node[f,right=of b1](b2){Fine-tune\\on water};
+\node[b,right=of b2](b3){Per-pixel\\curves};
+\node[b,right=of b3](b4){Enhanced\\water};
+\draw[a](b1)--(b2);\draw[a](b2)--(b3);\draw[a](b3)--(b4);
+\node[font=\scriptsize,below=5mm of lb](lc){(c)};
+\node[b,right=1.5mm of lc](c1){HSV mask\\Eq.~(2)};
+\node[f,right=of c1](c2){Morph.\\clean-up};
+\node[f,right=of c2](c3){Drop large\\patches};
+\node[b,right=of c3](c4){Telea\\inpaint};
+\draw[a](c1)--(c2);\draw[a](c2)--(c3);\draw[a](c3)--(c4);
+\node[font=\scriptsize,below=5mm of lc](ld){(d)};
+\node[b,right=1.5mm of ld](d1){M2-Net\\at $448^2$};
+\node[b,right=of d1](d2){Highlight\\map, clean};
+\node[f,right=of d2](d3){Threshold\\in water};
+\node[f,right=of d3](d4){Replace\\masked px};
+\draw[a](d1)--(d2);\draw[a](d2)--(d3);\draw[a](d3)--(d4);
+\end{tikzpicture}
+\caption{Correction methods: (a) CLAHE and (b) Zero-DCE++ for low contrast; (c) glare masking with Telea inpainting and (d) M2-Net for sun glare. Shaded steps are our adaptations of the standard methods to surf imagery.}
+\label{fig:methods}
+\end{figure}
+
+\subsection{Sun-glare correction}
+\textbf{Glare masking with Telea inpainting.} The mask of Eq.~\eqref{eq:mask} is computed within the water region with $\tau_V=220$ and $\tau_S=40$ (8-bit scale). It is then cleaned in four steps: a $3\times3$ morphological opening removes isolated pixels; connected components below a minimum area are discarded, so that small glints are ignored; the remaining patches are dilated to cover their soft edges; and patches larger than 1\% of the image are excluded, because inpainting a large region would synthesize water where a surfer may be present. The remaining mask is filled with Telea inpainting. Fig.~\ref{fig:thresh} shows the sensitivity of the mask to the thresholds. Lower $\tau_V$ marks the bright band at the horizon, and all settings mark foam along the breaking waves, which confirms that color thresholds alone do not separate glare from foam.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/glare_thresholds.jpg}
+\caption{Glare mask (red) for different thresholds on a Surfline frame. From left: original; $(\tau_V,\tau_S)=(200,40)$, $(220,40)$, $(240,40)$, $(220,20)$ and $(220,60)$, masking 3.47\%, 1.35\%, 1.66\%, 0.90\% and 1.35\% of the image. All settings respond mainly to breaking-wave foam and shoreline reflections.}
+\label{fig:thresh}
+\end{figure*}
+
+\textbf{M2-Net.} The published model is applied to a $448\times448$ resized copy of the image to obtain a highlight map $H\in[0,1]$ and a highlight-free image, both upsampled to the original resolution. Pixels are replaced by the highlight-free output only where $H>0.5$ and only within the water region; all other pixels are left unchanged. Confining the correction to the predicted highlights limits the changes the network can introduce in regions without glare, which is important because its training data contains few ocean scenes.
+
+\subsection{Combined artifacts}
+In late afternoon, the low sun produces glare on the water and makes surfers appear as dark silhouettes, so many images contain both artifacts. We apply one correction from each family in sequence and evaluate both orders: for the classical pair, Telea$\to$CLAHE and CLAHE$\to$Telea; for the deep-learning pair, M2-Net$\to$Zero-DCE++ and Zero-DCE++$\to$M2-Net, using the fine-tuned Zero-DCE++. Applying glare correction first prevents contrast enhancement from spreading saturated values into neighboring tiles; applying contrast correction first allows the glare detector to operate on a higher-contrast image.
+
+\subsection{Evaluation metrics}
+\textbf{Count error} is the mean absolute difference between the predicted and true number of surfers per image, and is the primary metric. \textbf{False detections per image} and \textbf{recall} are computed by greedy matching of predictions (in order of confidence) to ground-truth boxes at IoU\,$\ge$\,0.5. \textbf{mAP@0.5} is computed with the standard evaluation at low confidence threshold. \textbf{Processing time} is the preprocessing time per image on an NVIDIA RTX 4070 Laptop GPU. For each metric, 95\% confidence intervals are obtained from 2000 bootstrap resamples over images~\cite{efron}. Differences from the baseline are computed on paired resamples, and a difference is called \emph{significant} when its interval excludes zero. In addition, the Surfline test set is analyzed separately on the low-C, high-C, glare and no-glare subsets.
+
+% ---------------------------------------------------------------------
+\subsection{Simulation results}
+
+\textbf{Individual artifacts.} Table~\ref{tab:main} and Fig.~\ref{fig:bars} report the results on the 370 Surfline test frames. The uncorrected baseline achieves a count error of 0.86, 1.45 false detections per image, a recall of 0.885 and an mAP@0.5 of 0.881.
+
+\begin{table*}[t]
+\centering\small
+\caption{Results on the Surfline test set (370 images, 3144 surfers) with the frozen detector. $\Delta$ is the paired difference in count error relative to the baseline with its 95\% bootstrap confidence interval; bold indicates a significant difference. Time is the preprocessing time per $640\times640$ image.}
+\label{tab:main}
+\begin{tabular}{llcccccc}
+\toprule
+Artifact & Method & Count error & $\Delta$ count error [95\% CI] & False det./img & Recall & mAP@0.5 & Time (s)\\
+\midrule
+--- & Baseline (no correction) & 0.86 & --- & 1.45 & 0.885 & 0.881 & ---\\
+\midrule
+\multirow{4}{*}{Low contrast} & CLAHE & 1.08 & \textbf{+0.22 [+0.11, +0.34]} & 1.95 & 0.816 & 0.806 & 0.007\\
+ & Zero-DCE++ (pretrained) & 1.30 & \textbf{+0.45 [+0.26, +0.64]} & 1.87 & 0.786 & 0.779 & 0.016\\
+ & Zero-DCE++ (fine-tuned) & 0.89 & +0.03 [$-$0.05, +0.12] & 1.34 & 0.855 & 0.860 & 0.018\\
+ & Top-hat & 1.59 & \textbf{+0.74 [+0.56, +0.92]} & 2.51 & 0.827 & --- & 0.007\\
+\midrule
+\multirow{2}{*}{Sun glare} & Mask + Telea & 0.86 & +0.01 [$-$0.02, +0.04] & 1.47 & 0.881 & 0.879 & 0.026\\
+ & M2-Net & 0.88 & +0.02 [$-$0.00, +0.05] & 1.48 & 0.882 & 0.879 & 0.173\\
+\midrule
+\multirow{4}{*}{Combined} & Telea $\to$ CLAHE & 1.05 & \textbf{+0.19 [+0.07, +0.31]} & 1.95 & 0.809 & 0.803 & 0.033\\
+ & CLAHE $\to$ Telea & 1.02 & \textbf{+0.16 [+0.05, +0.28]} & 1.89 & 0.808 & 0.799 & 0.044\\
+ & M2-Net $\to$ Zero-DCE++ & 0.93 & +0.07 [$-$0.01, +0.17] & 1.34 & 0.851 & 0.854 & 0.185\\
+ & Zero-DCE++ $\to$ M2-Net & 0.89 & +0.04 [$-$0.06, +0.13] & 1.33 & 0.851 & 0.855 & 0.170\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/bars_surfline.png}
+\caption{Surfline test results with paired-bootstrap 95\% confidence intervals. Blue: low-contrast corrections; orange: glare corrections; purple: combinations; dashed line: baseline.}
+\label{fig:bars}
+\end{figure*}
+
+For low contrast, both classical methods degrade performance significantly. CLAHE increases the count error by 0.22, adds 0.50 false detections per image and reduces recall by 6.9 percentage points. The top-hat filter has the largest effect, with a count-error increase of 0.74 and 2.51 false detections per image. The pretrained Zero-DCE++ also degrades performance (count error 1.30, recall 0.786). Adapting Zero-DCE++ to surf imagery removes most of this degradation: the fine-tuned model reaches a count error of 0.89, which is not significantly different from the baseline, and it is the only correction that significantly \emph{reduces} false detections, from 1.45 to 1.34 per image (paired difference $-0.11$ [$-0.18$, $-0.04$]). Its recall is 3.0 points lower than the baseline, which offsets the reduction in false detections in the count error.
+
+For sun glare, both corrections are statistically indistinguishable from the baseline. Mask + Telea changes the count error by +0.01 and M2-Net by +0.02, with confidence intervals that include zero, and both keep false detections and recall within 0.03 and 0.004 of the baseline, respectively.
+
+\textbf{Combined artifacts.} The combined pipelines follow the behavior of their contrast component. Both classical combinations increase the count error significantly (+0.16 and +0.19), whereas both deep-learning combinations are statistically equivalent to the baseline and, like the fine-tuned Zero-DCE++ alone, reduce false detections to 1.33--1.34 per image. The order of the two corrections has a small effect: CLAHE$\to$Telea yields 1.02 and Telea$\to$CLAHE 1.05, and Zero-DCE++$\to$M2-Net yields 0.89 and M2-Net$\to$Zero-DCE++ 0.93. In both cases the difference is well within the confidence intervals.
+
+\textbf{Subgroup analysis.} Table~\ref{tab:groups} breaks down the count error by surfer contrast and glare. The baseline error is higher on low-C frames (1.12) than on high-C frames (0.62), and higher on glare frames (0.92) than on frames without glare (0.83), which confirms that both artifacts degrade counting. On low-C frames, the fine-tuned Zero-DCE++ (1.10) matches the baseline, while CLAHE (1.38) and top-hat (2.05) are worse. On high-C frames every correction increases the error. On glare frames, Zero-DCE++$\to$M2-Net (0.84) and the fine-tuned Zero-DCE++ (0.85) have lower error than the baseline (0.92), the largest improvements observed in any subgroup; with 103 images, however, these differences are small relative to the sampling variability.
+
+\begin{table}[t]
+\centering\small
+\caption{Surfline test count error by subgroup.}
+\label{tab:groups}
+\begin{tabular}{lcccc}
+\toprule
+Method & Low-C & High-C & Glare & No glare\\
+ & (177) & (193) & (103) & (267)\\
+\midrule
+Baseline & 1.12 & \textbf{0.62} & 0.92 & 0.83\\
+CLAHE & 1.38 & 0.81 & 1.18 & 1.04\\
+Zero-DCE++ (pre.) & 1.69 & 0.94 & 1.09 & 1.39\\
+Zero-DCE++ (FT) & \textbf{1.10} & 0.70 & 0.85 & 0.90\\
+Top-hat & 2.05 & 1.18 & 2.24 & 1.34\\
+Mask + Telea & 1.12 & 0.63 & 0.97 & \textbf{0.82}\\
+M2-Net & 1.15 & 0.63 & 0.96 & 0.85\\
+Telea $\to$ CLAHE & 1.29 & 0.82 & 1.08 & 1.03\\
+CLAHE $\to$ Telea & 1.31 & 0.75 & 1.07 & 1.00\\
+M2-Net $\to$ ZDCE++ & 1.18 & 0.70 & 0.91 & 0.94\\
+ZDCE++ $\to$ M2-Net & 1.12 & 0.68 & \textbf{0.84} & 0.91\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Detector retrained on corrected images.} To test whether a detector adapted to the corrected images benefits from the corrections, we retrained YOLO11s with identical settings on CLAHE-processed and fine-tuned-Zero-DCE++-processed Surfline images, and additionally trained a detector on raw images with the framework's default color augmentation. Table~\ref{tab:retrain} shows the results. On Surfline, the CLAHE-trained detector recovers the baseline level (0.87, not significant), the Zero-DCE++-trained detector is significantly worse (0.96), and color augmentation has no significant effect (0.91). On the iPhone photographs all three retrained detectors are significantly worse than the baseline.
+
+\begin{table}[t]
+\centering\small
+\caption{Count error of detectors retrained on corrected or color-augmented images, evaluated on the matching corrected test images. $\Delta$ is relative to the baseline detector on raw images; bold indicates a significant difference.}
+\label{tab:retrain}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Surfline (370)} & \multicolumn{2}{c}{iPhone (96)}\\
+Training images & Error & $\Delta$ & Error & $\Delta$\\
+\midrule
+Raw (baseline) & 0.86 & --- & 2.04 & ---\\
+CLAHE & 0.87 & +0.02 & 2.55 & \textbf{+0.51}\\
+Zero-DCE++ (FT) & 0.96 & \textbf{+0.10} & 2.41 & \textbf{+0.36}\\
+Raw + color aug. & 0.91 & +0.05 & 2.55 & \textbf{+0.51}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Generalization to the La Jolla iPhone dataset.} Table~\ref{tab:phone} and Fig.~\ref{fig:phone} report the results on our photographs, with images resized to the detector's 640-pixel input. The detector transfers to this domain with reduced accuracy: the baseline recall is 0.50 and the mAP@0.5 is 0.42, compared with 0.885 and 0.881 on Surfline, and the negative count bias ($-0.65$ surfers per image) shows that the detector undercounts. The ranking of methods is consistent with Surfline. No correction lowers the count error; the glare corrections are neutral (+0.01 and +0.05); CLAHE increases false detections significantly (+0.50 per image); the top-hat filter is again the worst method (count error 3.02, recall 0.28); and the fine-tuned Zero-DCE++ again reduces false detections significantly ($-0.29$ per image) while reducing recall. Increasing the detector input to 1280 pixels did not improve the baseline (count error 3.03) or change the method ranking.
+
+\begin{table}[t]
+\centering\small
+\caption{Results on the La Jolla iPhone test set (96 images, 422 surfers). $\Delta$ is the paired change in count error; bold indicates a significant difference.}
+\label{tab:phone}
+\begin{tabular}{lcccc}
+\toprule
+Method & Count err. & $\Delta$ & FP/img & Recall\\
+\midrule
+Baseline & 2.04 & --- & 1.55 & 0.500\\
+CLAHE & 2.26 & +0.22 & 2.05 & 0.512\\
+Zero-DCE++ (pre.) & 2.35 & \textbf{+0.31} & 2.66 & 0.410\\
+Zero-DCE++ (FT) & 2.28 & \textbf{+0.24} & 1.26 & 0.445\\
+Top-hat & 3.02 & \textbf{+0.98} & 1.19 & 0.280\\
+Mask + Telea & 2.05 & +0.01 & 1.56 & 0.500\\
+M2-Net & 2.09 & +0.05 & 1.54 & 0.505\\
+Telea $\to$ CLAHE & 2.22 & +0.18 & 2.07 & 0.512\\
+CLAHE $\to$ Telea & 2.35 & +0.31 & 2.05 & 0.505\\
+M2-Net $\to$ ZDCE++ & 2.35 & \textbf{+0.31} & 1.29 & 0.427\\
+ZDCE++ $\to$ M2-Net & 2.28 & \textbf{+0.24} & 1.27 & 0.438\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/bars_phone.png}
+\caption{La Jolla iPhone test results with 95\% confidence intervals.}
+\label{fig:phone}
+\end{figure}
+
+\textbf{Processing time.} All methods take at most 0.19\,s per $640\times640$ frame (Table~\ref{tab:main}), which is sufficient for surf cameras that update every few seconds. On full-resolution iPhone photographs, M2-Net requires about 1.2\,s per image.
+
+% ---------------------------------------------------------------------
+\subsection{Discussion}
+
+\textbf{Why classical contrast enhancement fails.} Distant surfers are small, and CLAHE amplifies all local intensity variation at the scale of its tiles. On the ocean surface this includes swell lines, ripples and foam edges, which occur at the same spatial scale as surfers (Figs.~\ref{fig:panel} and~\ref{fig:sweep}). The detector therefore sees more surfer-like structures than before, which explains the increase of 0.50 false detections per image, while a black wetsuit has little internal texture to enhance. The top-hat filter targets exactly the size range of surfers and is therefore affected most strongly, because wave crests and foam fragments fall in the same size range. Recall also decreases, likely because the enhanced texture changes the appearance of the water around true surfers relative to the images the detector was trained on.
+
+\textbf{Why glare correction has no effect.} Only 28\% of Surfline test frames meet the glare criterion, and within these frames the cleaned mask covers a small fraction of the water, so the input to the detector is almost unchanged. In addition, the mask responds mainly to foam and shoreline reflections (Fig.~\ref{fig:thresh}), regions that are abundant in the training data and that the detector therefore already handles. Inpainting cannot restore a surfer that was fully hidden by saturation, so the main expected benefit of glare correction was a reduction of false detections from glints; the unchanged false-detection rate indicates that glints are not a major source of error for the trained detector.
+
+\textbf{Effect of domain adaptation.} The difference between the pretrained and fine-tuned Zero-DCE++ (count error 1.30 versus 0.89) shows that enhancement models trained on low-light photographs are not appropriate for surf imagery, and that non-reference training enables adaptation without clean references. The adapted model reduces false detections on both Surfline and the iPhone photographs, but it also loses some faint surfers, so the count error does not improve.
+
+\textbf{Interpretation.} The retraining experiment indicates that the corrections do not add information that the detector cannot extract from the raw image: even a detector trained on CLAHE-processed images only matches the baseline. Because the corrections are deterministic functions of the input, a detector trained on representative surf imagery can learn equivalent invariances.
+
+\textbf{Advantages.} The protocol isolates the effect of preprocessing and quantifies it with paired confidence intervals, which shows that visual improvement is a poor proxy for detection performance: CLAHE and the top-hat filter produce visibly higher-contrast images but worse counts. The glare corrections are safe in the sense that they do not degrade performance. The fine-tuned Zero-DCE++ offers a significant reduction in false detections at low computational cost, which is useful for applications in which overcounting is more costly than undercounting.
+
+\textbf{Limitations.} The Surfline images contain mostly moderate artifacts, which leaves limited room for improvement; severe low-contrast and heavy-glare frames are underrepresented. The iPhone set contains only two glare images, so glare conclusions rest on the Surfline data, and its smaller size yields wider confidence intervals. The classical parameters were fixed on representative frames rather than optimized for detection accuracy. Finally, one detector architecture was evaluated, and other detectors may respond differently to the same corrections.
+
+% =====================================================================
+\section{Summary and Future Work}
+\label{sec:summary}
+
+This project evaluated whether correcting low contrast and sun glare before detection improves surfer counting in surf-camera images. Using a frozen YOLO11s detector, we compared CLAHE, pretrained and fine-tuned Zero-DCE++, and a top-hat filter for low contrast; HSV masking with Telea inpainting and M2-Net for sun glare; and four combined pipelines. Evaluation was performed on 370 Surfline test frames and on a new set of 96 annotated iPhone photographs from La Jolla.
+
+None of the corrections lowered the baseline count error of 0.86 surfers per image on Surfline or 2.04 on the iPhone set. Classical contrast enhancement increased the error significantly (CLAHE: 1.08; top-hat: 1.59) by amplifying swell texture into false detections. Glare correction was statistically neutral. The fine-tuned Zero-DCE++ was the only method to reduce false detections significantly on both datasets, with a corresponding loss in recall, and the deep-learning combinations performed similarly. The order of the two corrections had no significant effect, and detectors retrained on corrected images did not surpass the baseline.
+
+Several directions could improve performance further. First, the enhancement network could be trained jointly with the detector, using the detection loss instead of image-quality losses, so that it learns to strengthen surfers while suppressing water texture. Second, the classical parameters could be selected by detection accuracy on the validation set. Third, additional photographs under heavy afternoon glare and overcast conditions would test the corrections where they have the most potential benefit. Fourth, slicing-aided inference~\cite{sahi} could address the small size of surfers in high-resolution photographs. Finally, video from fixed cameras could be exploited, since glare moves from frame to frame while surfers persist.
+
+% =====================================================================
+\section{Team Member Contributions}
+\textbf{Jasper Ha: 50\%} (low-contrast methods CLAHE/Zero-DCE++/top-hat, detector training, scoring and bootstrap code, data collection and labelling, proposal, update presentation, report).
+
+\noindent\textbf{Ying Gao: 50\%} (glare methods, data collection and labelling, proposal, update presentation, report).
+
+% =====================================================================
+\section{GitHub}
+Code, results and instructions:\\{\small\url{https://github.com/jaspyha/SurferDetection}}
+
+\clearpage
+\bibliographystyle{IEEEbib}
+\bibliography{refs}
+\end{document}

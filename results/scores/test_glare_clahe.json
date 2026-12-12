@@ -1,0 +1,49 @@
+{
+  "method": "glare_clahe",
+  "split": "test",
+  "imgsz": 640,
+  "conf": 0.25,
+  "mAP50": 0.8030779864703145,
+  "mAP50_95": 0.3335148507089322,
+  "sec_per_img": 0.03254650813225355,
+  "overall": {
+    "images": 370,
+    "gt_boxes": 3144,
+    "recall": 0.8091603053435115,
+    "count_error": 1.045945945945946,
+    "count_bias": 0.3324324324324324,
+    "false_det_per_img": 1.954054054054054
+  },
+  "low_C": {
+    "images": 177,
+    "gt_boxes": 1447,
+    "recall": 0.7774706288873532,
+    "count_error": 1.2881355932203389,
+    "count_bias": 0.4293785310734463,
+    "false_det_per_img": 2.248587570621469
+  },
+  "high_C": {
+    "images": 193,
+    "gt_boxes": 1697,
+    "recall": 0.8361814967589865,
+    "count_error": 0.8238341968911918,
+    "count_bias": 0.24352331606217617,
+    "false_det_per_img": 1.6839378238341969
+  },
+  "glare": {
+    "images": 103,
+    "gt_boxes": 882,
+    "recall": 0.8163265306122449,
+    "count_error": 1.0776699029126213,
+    "count_bias": 0.49514563106796117,
+    "false_det_per_img": 2.0679611650485437
+  },
+  "no_glare": {
+    "images": 267,
+    "gt_boxes": 2262,
+    "recall": 0.8063660477453581,
+    "count_error": 1.0337078651685394,
+    "count_bias": 0.2696629213483146,
+    "false_det_per_img": 1.9101123595505618
+  }
+}

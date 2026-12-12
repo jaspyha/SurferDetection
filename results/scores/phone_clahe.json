@@ -1,0 +1,49 @@
+{
+  "method": "clahe",
+  "split": "phone",
+  "imgsz": 640,
+  "conf": 0.25,
+  "mAP50": 0.38730198115472725,
+  "mAP50_95": 0.14456829546303968,
+  "sec_per_img": 0.2689511346434301,
+  "overall": {
+    "images": 96,
+    "gt_boxes": 422,
+    "recall": 0.5118483412322274,
+    "count_error": 2.2604166666666665,
+    "count_bias": -0.09375,
+    "false_det_per_img": 2.0520833333333335
+  },
+  "low_C": {
+    "images": 48,
+    "gt_boxes": 238,
+    "recall": 0.4369747899159664,
+    "count_error": 2.5208333333333335,
+    "count_bias": -1.0208333333333333,
+    "false_det_per_img": 1.7708333333333333
+  },
+  "high_C": {
+    "images": 48,
+    "gt_boxes": 184,
+    "recall": 0.6086956521739131,
+    "count_error": 2.0,
+    "count_bias": 0.8333333333333334,
+    "false_det_per_img": 2.3333333333333335
+  },
+  "glare": {
+    "images": 2,
+    "gt_boxes": 6,
+    "recall": 0.16666666666666666,
+    "count_error": 2.5,
+    "count_bias": -2.5,
+    "false_det_per_img": 0.0
+  },
+  "no_glare": {
+    "images": 94,
+    "gt_boxes": 416,
+    "recall": 0.5168269230769231,
+    "count_error": 2.25531914893617,
+    "count_bias": -0.0425531914893617,
+    "false_det_per_img": 2.095744680851064
+  }
+}
